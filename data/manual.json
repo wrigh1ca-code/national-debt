@@ -1,0 +1,801 @@
+{
+ "_readme": "Hand-maintained figures from annual reports. Edit these when a reminder issue says a new report is out; the site rebuilds from this file. Dollar amounts are in billions unless the key ends in _T (trillions).",
+ "budget": {
+  "fy": 2026,
+  "as_of": "2026-11-09",
+  "source": "CBO, Monthly Budget Review: Summary for Fiscal Year 2026",
+  "revenue_total": 5403,
+  "outlays_total": 7396,
+  "deficit": 1992,
+  "gdp_fy": 32350,
+  "deficit_pct_gdp": 6.2,
+  "debt_public_pct_gdp": 100,
+  "revenue": {
+   "individual": 2846,
+   "payroll": 1812,
+   "corporate": 381,
+   "customs": 173,
+   "other": 191
+  },
+  "outlays": {
+   "social_security": 1654,
+   "medicare": 1069,
+   "medicaid": 723,
+   "defense": 917,
+   "net_interest": 1142,
+   "other": 1891
+  },
+  "interest_note": "FY2026 was the first year net interest passed $1 trillion."
+ },
+ "else_breakdown": {
+  "as_of": "2026-09",
+  "source": "CBO and Treasury Monthly Treasury Statement, September 2026 (agency outlays, net)",
+  "items": [
+   [
+    "Veterans' benefits & VA health care",
+    416,
+    1,
+    "Disability compensation, pensions, VA hospitals and clinics",
+    "Veterans &<br>VA health care"
+   ],
+   [
+    "SNAP & food aid",
+    137,
+    2,
+    "SNAP, school breakfast and lunch, WIC",
+    "SNAP &<br>food aid"
+   ],
+   [
+    "Federal retirement & health",
+    136,
+    3,
+    "Civilian federal employee pensions and health benefits (OPM)",
+    "Federal<br>retirement"
+   ],
+   [
+    "Transportation",
+    124,
+    4,
+    "Highways, transit, aviation and air traffic control",
+    "Highways<br>& transit"
+   ],
+   [
+    "Homeland Security",
+    110,
+    5,
+    "Border and immigration, FEMA, TSA, Coast Guard",
+    "Homeland<br>Security"
+   ],
+   [
+    "Refundable tax credits",
+    100,
+    0,
+    "EITC, Child Tax Credit, and education credit payments",
+    ""
+   ],
+   [
+    "Education",
+    75,
+    0,
+    "Student aid, K-12 grants",
+    ""
+   ],
+   [
+    "Supplemental Security Income",
+    70,
+    0,
+    "Cash aid for low-income seniors and people with disabilities",
+    ""
+   ],
+   [
+    "Housing (HUD)",
+    68,
+    0,
+    "Rental assistance, public housing",
+    ""
+   ]
+  ]
+ },
+ "cbo": {
+  "as_of": "2026-02",
+  "source": "CBO, The Budget and Economic Outlook: 2026 to 2036",
+  "outlays_now_T": 7.4,
+  "outlays_2036_T": 11.4,
+  "revenue_2036_T": 8.3,
+  "revenue_pct_2036": 17.8,
+  "outlays_pct_2036": 24.4,
+  "debt_pct_2030": 108,
+  "debt_pct_2036": 120,
+  "debt_pct_2056": 172,
+  "real_growth": 1.8,
+  "inflation": 2.1,
+  "end_year": 2036
+ },
+ "irs": {
+  "tax_year": 2023,
+  "source": "IRS Statistics of Income via Tax Foundation",
+  "returns_m": 153,
+  "avg_rate_all": 14.1,
+  "groups": [
+   [
+    "Bottom 50%",
+    "under $53,801",
+    12.33,
+    3.26,
+    3.7
+   ],
+   [
+    "Top 25–50%",
+    "$53,801–$105,604",
+    19.15,
+    10.43,
+    7.7
+   ],
+   [
+    "Top 10–25%",
+    "$105,604–$187,608",
+    20.92,
+    15.77,
+    10.6
+   ],
+   [
+    "Top 5–10%",
+    "$187,608–$272,209",
+    11.18,
+    11.25,
+    14.2
+   ],
+   [
+    "Top 1–5%",
+    "$272,209–$675,602",
+    15.79,
+    20.9,
+    18.7
+   ],
+   [
+    "Top 1%",
+    "over $675,602",
+    20.63,
+    38.4,
+    26.3
+   ]
+  ],
+  "top1": {
+   "returns_m": 1.53,
+   "threshold": 675602,
+   "agi": 3130,
+   "tax": 823,
+   "rate": 26.3,
+   "share_tax": 38.4
+  },
+  "top0001": {
+   "threshold_m": 78.6,
+   "rate": 23.6
+  },
+  "top10": {
+   "threshold": 187608,
+   "share_income": 47.6,
+   "share_tax": 70.5
+  },
+  "bottom50": {
+   "share_income": 12.3,
+   "share_tax": 3.3
+  }
+ },
+ "trustees": {
+  "year": 2026,
+  "source": "2026 Social Security and Medicare Trustees Reports",
+  "ss_unfunded_T": 29.3,
+  "medicare_unfunded_T": 65.3,
+  "ss_reserves_T": 2.56,
+  "oasi_depletion": "late 2032",
+  "hi_depletion": "2033",
+  "oasi_payable_pct": 78,
+  "treasury_sosi_T": 88.4,
+  "ss_trust_fund_T": 2.3
+ },
+ "households_m": 134.8,
+ "history": {
+  "as_of_fy": 2026,
+  "pct_gdp": [
+   [
+    1940,
+    43.6
+   ],
+   [
+    1941,
+    41.5
+   ],
+   [
+    1942,
+    45.9
+   ],
+   [
+    1943,
+    69.2
+   ],
+   [
+    1944,
+    86.4
+   ],
+   [
+    1945,
+    103.9
+   ],
+   [
+    1946,
+    106.1
+   ],
+   [
+    1947,
+    93.9
+   ],
+   [
+    1948,
+    82.4
+   ],
+   [
+    1950,
+    78.5
+   ],
+   [
+    1955,
+    55.7
+   ],
+   [
+    1960,
+    44.3
+   ],
+   [
+    1965,
+    36.7
+   ],
+   [
+    1970,
+    27.0
+   ],
+   [
+    1974,
+    23.2
+   ],
+   [
+    1975,
+    24.5
+   ],
+   [
+    1980,
+    25.5
+   ],
+   [
+    1985,
+    35.3
+   ],
+   [
+    1990,
+    40.8
+   ],
+   [
+    1993,
+    47.9
+   ],
+   [
+    1995,
+    47.7
+   ],
+   [
+    2000,
+    33.7
+   ],
+   [
+    2001,
+    31.5
+   ],
+   [
+    2005,
+    35.6
+   ],
+   [
+    2007,
+    35.2
+   ],
+   [
+    2008,
+    39.2
+   ],
+   [
+    2009,
+    52.2
+   ],
+   [
+    2010,
+    60.6
+   ],
+   [
+    2011,
+    65.5
+   ],
+   [
+    2012,
+    70.0
+   ],
+   [
+    2013,
+    71.9
+   ],
+   [
+    2014,
+    73.3
+   ],
+   [
+    2015,
+    72.2
+   ],
+   [
+    2016,
+    75.6
+   ],
+   [
+    2017,
+    75.7
+   ],
+   [
+    2018,
+    77.1
+   ],
+   [
+    2019,
+    79.2
+   ],
+   [
+    2020,
+    99.6
+   ],
+   [
+    2021,
+    97.0
+   ],
+   [
+    2022,
+    94.7
+   ],
+   [
+    2023,
+    96.0
+   ],
+   [
+    2024,
+    97.8
+   ],
+   [
+    2025,
+    99.0
+   ],
+   [
+    2026,
+    100.0
+   ]
+  ],
+  "cbo_projection": [
+   [
+    2026,
+    100
+   ],
+   [
+    2030,
+    108
+   ],
+   [
+    2036,
+    120
+   ]
+  ],
+  "gross_T": [
+   [
+    1940,
+    0.051
+   ],
+   [
+    1945,
+    0.259
+   ],
+   [
+    1950,
+    0.257
+   ],
+   [
+    1960,
+    0.291
+   ],
+   [
+    1970,
+    0.381
+   ],
+   [
+    1980,
+    0.908
+   ],
+   [
+    1985,
+    1.817
+   ],
+   [
+    1990,
+    3.206
+   ],
+   [
+    1995,
+    4.921
+   ],
+   [
+    2000,
+    5.629
+   ],
+   [
+    2005,
+    7.933
+   ],
+   [
+    2008,
+    10.025
+   ],
+   [
+    2010,
+    13.529
+   ],
+   [
+    2012,
+    16.066
+   ],
+   [
+    2015,
+    18.151
+   ],
+   [
+    2019,
+    22.719
+   ],
+   [
+    2020,
+    26.945
+   ],
+   [
+    2021,
+    28.429
+   ],
+   [
+    2022,
+    30.929
+   ],
+   [
+    2023,
+    33.167
+   ],
+   [
+    2024,
+    35.465
+   ],
+   [
+    2025,
+    37.64
+   ],
+   [
+    2026,
+    40.17
+   ]
+  ],
+  "public_T": [
+   [
+    1940,
+    0.043
+   ],
+   [
+    1945,
+    0.235
+   ],
+   [
+    1950,
+    0.219
+   ],
+   [
+    1960,
+    0.237
+   ],
+   [
+    1970,
+    0.283
+   ],
+   [
+    1980,
+    0.712
+   ],
+   [
+    1985,
+    1.507
+   ],
+   [
+    1990,
+    2.412
+   ],
+   [
+    1995,
+    3.604
+   ],
+   [
+    2000,
+    3.41
+   ],
+   [
+    2005,
+    4.592
+   ],
+   [
+    2008,
+    5.803
+   ],
+   [
+    2010,
+    9.019
+   ],
+   [
+    2012,
+    11.281
+   ],
+   [
+    2015,
+    13.117
+   ],
+   [
+    2019,
+    16.801
+   ],
+   [
+    2020,
+    21.017
+   ],
+   [
+    2021,
+    22.284
+   ],
+   [
+    2022,
+    24.252
+   ],
+   [
+    2023,
+    26.236
+   ],
+   [
+    2024,
+    28.2
+   ],
+   [
+    2025,
+    30.3
+   ],
+   [
+    2026,
+    32.4
+   ]
+  ]
+ },
+ "fallback": {
+  "_readme": "Used only when the automatic sources have never succeeded.",
+  "monetary_base_series_T": [
+   [
+    2000,
+    0.59
+   ],
+   [
+    2002,
+    0.68
+   ],
+   [
+    2004,
+    0.76
+   ],
+   [
+    2006,
+    0.81
+   ],
+   [
+    2007,
+    0.825
+   ],
+   [
+    2008,
+    1.655
+   ],
+   [
+    2009,
+    2.02
+   ],
+   [
+    2010,
+    2.01
+   ],
+   [
+    2011,
+    2.61
+   ],
+   [
+    2012,
+    2.67
+   ],
+   [
+    2013,
+    3.72
+   ],
+   [
+    2014,
+    3.99
+   ],
+   [
+    2015,
+    3.81
+   ],
+   [
+    2016,
+    3.54
+   ],
+   [
+    2017,
+    3.85
+   ],
+   [
+    2018,
+    3.41
+   ],
+   [
+    2019,
+    3.43
+   ],
+   [
+    2020,
+    5.21
+   ],
+   [
+    2021,
+    6.41
+   ],
+   [
+    2022,
+    5.42
+   ],
+   [
+    2023,
+    5.64
+   ],
+   [
+    2024,
+    5.58
+   ],
+   [
+    2025,
+    5.37
+   ],
+   [
+    2026.7,
+    5.45
+   ]
+  ],
+  "fed_treasuries_series_T": [
+   [
+    2007,
+    0.74
+   ],
+   [
+    2008,
+    0.48
+   ],
+   [
+    2009,
+    0.78
+   ],
+   [
+    2010,
+    1.02
+   ],
+   [
+    2011,
+    1.67
+   ],
+   [
+    2012,
+    1.67
+   ],
+   [
+    2013,
+    2.21
+   ],
+   [
+    2014,
+    2.46
+   ],
+   [
+    2015,
+    2.46
+   ],
+   [
+    2016,
+    2.46
+   ],
+   [
+    2017,
+    2.45
+   ],
+   [
+    2018,
+    2.23
+   ],
+   [
+    2019,
+    2.33
+   ],
+   [
+    2020,
+    4.69
+   ],
+   [
+    2021,
+    5.65
+   ],
+   [
+    2022,
+    5.5
+   ],
+   [
+    2023,
+    4.88
+   ],
+   [
+    2024,
+    4.25
+   ],
+   [
+    2025,
+    4.2
+   ]
+  ],
+  "imf": {
+   "edition": "April 2026",
+   "year": 2026,
+   "countries": {
+    "Japan": 204,
+    "Italy": 138,
+    "Greece": 137,
+    "United States": 126,
+    "France": 118,
+    "Canada": 111,
+    "Belgium": 109,
+    "China": 107,
+    "United Kingdom": 104,
+    "Brazil": 97,
+    "Germany": 64
+   },
+   "world": 94,
+   "world_year": 2025
+  },
+  "personal_income": 26960,
+  "corp_profits": 4565.5,
+  "gdp": 33056,
+  "mortgage30": 6.25,
+  "fed_treasuries_T": 4.4,
+  "tic": {
+   "month": "2026-07",
+   "total": 9248.4,
+   "countries": {
+    "Japan": 1103.9,
+    "United Kingdom": 998.3,
+    "China": 618.0,
+    "Belgium": 470.7
+   }
+  },
+  "debt": {
+   "date": "2026-11-03",
+   "total": 40547000000000.0,
+   "public": 32765000000000.0,
+   "intragov": 7782000000000.0,
+   "per_second": 75863
+  }
+ }
+}

@@ -161,7 +161,7 @@ def fetch_imf():
 
 # ---------------------------------------------------------------- FRED
 FRED_SERIES = {
-    "BOGMBASE": "monetary_base",      # $ millions, monthly
+    "BOGMBASE": "monetary_base",      # $ billions, monthly
     "TREAST": "fed_treasuries",       # $ millions, weekly
     "PI": "personal_income",          # $ billions, SAAR, monthly
     "A446RC1Q027SBEA": "corp_profits",  # $ billions, SAAR, quarterly
@@ -213,9 +213,9 @@ def fetch_fred():
             obs = fred_series(sid)
             d, v = obs[-1]
             entry = {"date": d, "value": v}
-            if sid == "BOGMBASE":
-                entry["year_end_T"] = year_end([o for o in obs if o[0] >= "2000"], 1e-6)
-            if sid == "TREAST":
+            if sid == "BOGMBASE":   # billions of dollars
+                entry["year_end_T"] = year_end([o for o in obs if o[0] >= "2000"], 1e-3)
+            if sid == "TREAST":     # millions of dollars
                 entry["year_end_T"] = year_end([o for o in obs if o[0] >= "2007"], 1e-6)
             out[name] = entry
         except Exception as e:  # noqa: BLE001

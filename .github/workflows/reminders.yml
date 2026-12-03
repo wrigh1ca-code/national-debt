@@ -1,0 +1,26 @@
+name: Report reminders
+
+# Some numbers come from reports, not data feeds. On the 1st of the month when
+# one of those reports is due, open an issue with a checklist.
+on:
+  schedule:
+    - cron: "11 15 1 * *"
+  workflow_dispatch:
+    inputs:
+      month:
+        description: "Pretend it is this month (1-12) to preview a reminder"
+        required: false
+
+permissions:
+  issues: write
+
+jobs:
+  remind:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Open reminder issues that are due
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FORCE_MONTH: ${{ github.event.inputs.month }}
+        run: python3 scripts/reminders.py

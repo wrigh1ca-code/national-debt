@@ -1,0 +1,64 @@
+name: Update data
+
+# Every day after Treasury posts the previous day's debt figures (~3:30pm ET),
+# fetch fresh numbers, rebuild the page, and commit if anything changed.
+on:
+  schedule:
+    - cron: "17 23 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch data
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}   # optional backup route for FRED
+        run: python3 scripts/update_data.py
+
+      - name: Build page
+        run: python3 scripts/build.py
+
+      - name: Commit and push
+        run: |
+          git config user.name "national-debt-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/auto.json data/flags.json index.html
+          if git diff --cached --quiet; then
+            echo "No changes."
+          else
+            git commit -m "Daily data update $(date -u +%Y-%m-%d)"
+            git push
+          fi
+
+      - name: Open an issue if something needs a person
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import json, subprocess
+          flags = json.load(open("data/flags.json"))
+          title = "Site data needs attention"
+          existing = subprocess.run(["gh", "issue", "list", "--state", "open", "--search", f'in:title "{title}"',
+                                     "--json", "number", "--jq", ".[0].number"], capture_output=True, text=True).stdout.strip()
+          if not flags:
+              print("No flags.")
+          else:
+              body = "The daily update found something that needs a person:\n\n" + "\n".join(f"- [ ] {f}" for f in flags) + \
+                     "\n\nTip: paste this issue's link to Claude and ask it to make the update."
+              if existing:
+                  subprocess.run(["gh", "issue", "edit", existing, "--body", body], check=True)
+              else:
+                  subprocess.run(["gh", "issue", "create", "--title", title, "--body", body], check=True)
+          PY
