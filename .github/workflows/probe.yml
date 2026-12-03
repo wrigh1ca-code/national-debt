@@ -1,0 +1,23 @@
+name: Probe data sources (temporary)
+on: workflow_dispatch
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Probe
+        run: |
+          set +e
+          p(){ echo; echo "=================== $1"; curl -sSL -m 60 -A "Mozilla/5.0 national-debt-primer" "$2" | head -c ${3:-2500}; echo; }
+          F=https://api.fiscaldata.treasury.gov/services/api/fiscal_service
+          p debt_to_penny "$F/v2/accounting/od/debt_to_penny?sort=-record_date&page%5Bsize%5D=2"
+          p mts1 "$F/v1/accounting/mts/mts_table_1?sort=-record_date&page%5Bsize%5D=20" 6000
+          p fred_BOGMBASE "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BOGMBASE" 300
+          p fred_tail "https://fred.stlouisfed.org/graph/fredgraph.csv?id=TREAST&cosd=2026-09-01" 400
+          p fred_PI "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PI&cosd=2026-01-01" 400
+          p fred_GDP "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDP&cosd=2025-01-01" 400
+          p fred_CP "https://fred.stlouisfed.org/graph/fredgraph.csv?id=A446RC1Q027SBEA&cosd=2025-01-01" 400
+          p fred_MORT "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MORTGAGE30US&cosd=2026-11-01" 400
+          p tic_txt "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.txt" 5000
+          p tic_html "https://ticdata.treasury.gov/resource-center/data-chart-center/tic/Documents/slt_table5.html" 3000
+          p imf "https://www.imf.org/external/datamapper/api/v1/GGXWDG_NGDP/USA/JPN" 3000
+          p imf_world "https://www.imf.org/external/datamapper/api/v1/GGXWDG_NGDP/WEOWORLD" 1500
