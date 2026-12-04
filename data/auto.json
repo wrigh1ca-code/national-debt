@@ -1,9 +1,9 @@
 {
  "_errors": {},
- "_run": "2026-12-03 21:48 UTC",
+ "_run": "2026-12-04 11:33 UTC",
  "debt": {
   "date": "2026-12-02",
-  "fetched": "2026-12-03",
+  "fetched": "2026-12-04",
   "intragov": 7765176408880.75,
   "pace_from": "2025-12-02",
   "per_second": 76957.2588197826,
@@ -13,12 +13,12 @@
  "fred": {
   "corp_profits": {
    "date": "2026-07-01",
-   "fetched": "2026-12-03",
+   "fetched": "2026-12-04",
    "value": 4770.721
   },
   "fed_treasuries": {
    "date": "2026-12-02",
-   "fetched": "2026-12-03",
+   "fetched": "2026-12-04",
    "value": 4596870.0,
    "year_end_T": [
     [
@@ -105,12 +105,12 @@
   },
   "gdp": {
    "date": "2026-07-01",
-   "fetched": "2026-12-03",
+   "fetched": "2026-12-04",
    "value": 33056.203
   },
   "monetary_base": {
    "date": "2026-10-01",
-   "fetched": "2026-12-03",
+   "fetched": "2026-12-04",
    "value": 5460.2,
    "year_end_T": [
     [
@@ -225,12 +225,12 @@
   },
   "mortgage30": {
    "date": "2026-12-03",
-   "fetched": "2026-12-03",
+   "fetched": "2026-12-04",
    "value": 7.21
   },
   "personal_income": {
    "date": "2026-10-01",
-   "fetched": "2026-12-03",
+   "fetched": "2026-12-04",
    "value": 27909.1
   }
  },
@@ -248,7 +248,7 @@
    "United Kingdom": 102,
    "United States": 127
   },
-  "fetched": "2026-12-03",
+  "fetched": "2026-12-04",
   "world": 95,
   "year": 2026
  },
@@ -261,7 +261,7 @@
    "receipts": 368.94011860277004,
    "through": "October"
   },
-  "fetched": "2026-12-03",
+  "fetched": "2026-12-04",
   "last_full_fy": {
    "deficit": 1992.5689656853501,
    "fy": 2026,
@@ -279,7 +279,7 @@
    "Japan": 1063.1,
    "United Kingdom": 985.8
   },
-  "fetched": "2026-12-03",
+  "fetched": "2026-12-04",
   "month": "2026-09",
   "total": 9241.2
  }
