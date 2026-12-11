@@ -1,25 +1,25 @@
 {
  "_errors": {},
- "_run": "2026-12-10 11:19 UTC",
+ "_run": "2026-12-11 12:05 UTC",
  "debt": {
-  "date": "2026-12-08",
-  "fetched": "2026-12-10",
-  "intragov": 7786433142721.16,
-  "pace_from": "2025-12-08",
-  "per_second": 77072.0506765569,
-  "public": 33040067186826.02,
-  "total": 40826500329547.18
+  "date": "2026-12-09",
+  "fetched": "2026-12-11",
+  "intragov": 7750505630053.51,
+  "pace_from": "2025-12-09",
+  "per_second": 76481.81015622844,
+  "public": 33038535206902.97,
+  "total": 40789040836956.48
  },
  "fred": {
   "corp_profits": {
    "date": "2026-07-01",
-   "fetched": "2026-12-10",
+   "fetched": "2026-12-11",
    "value": 4770.721
   },
   "fed_treasuries": {
-   "date": "2026-12-02",
-   "fetched": "2026-12-10",
-   "value": 4596870.0,
+   "date": "2026-12-09",
+   "fetched": "2026-12-11",
+   "value": 4602286.0,
    "year_end_T": [
     [
      2007,
@@ -99,18 +99,18 @@
     ],
     [
      2026,
-     4.597
+     4.602
     ]
    ]
   },
   "gdp": {
    "date": "2026-07-01",
-   "fetched": "2026-12-10",
+   "fetched": "2026-12-11",
    "value": 33056.203
   },
   "monetary_base": {
    "date": "2026-10-01",
-   "fetched": "2026-12-10",
+   "fetched": "2026-12-11",
    "value": 5460.2,
    "year_end_T": [
     [
@@ -224,13 +224,13 @@
    ]
   },
   "mortgage30": {
-   "date": "2026-12-03",
-   "fetched": "2026-12-10",
-   "value": 7.21
+   "date": "2026-12-10",
+   "fetched": "2026-12-11",
+   "value": 7.23
   },
   "personal_income": {
    "date": "2026-10-01",
-   "fetched": "2026-12-10",
+   "fetched": "2026-12-11",
    "value": 27909.1
   }
  },
@@ -248,29 +248,29 @@
    "United Kingdom": 102,
    "United States": 127
   },
-  "fetched": "2026-12-10",
+  "fetched": "2026-12-11",
   "world": 95,
   "year": 2026
  },
  "mts": {
   "current_fy": {
-   "deficit": 404.06354787759005,
+   "deficit": 586.64124635451,
    "fy": 2027,
-   "months": 1,
-   "outlays": 773.00366648036,
-   "receipts": 368.94011860277004,
-   "through": "October"
+   "months": 2,
+   "outlays": 1312.68083220319,
+   "receipts": 726.0395858486801,
+   "through": "November"
   },
-  "fetched": "2026-12-10",
+  "fetched": "2026-12-11",
   "last_full_fy": {
-   "deficit": 1992.5689656853501,
+   "deficit": 1988.32577207235,
    "fy": 2026,
    "months": 12,
-   "outlays": 7395.89687127893,
+   "outlays": 7391.6536776659295,
    "receipts": 5403.32790559358,
    "through": "September"
   },
-  "record_date": "2026-10-31"
+  "record_date": "2026-11-30"
  },
  "tic": {
   "countries": {
@@ -279,7 +279,7 @@
    "Japan": 1063.1,
    "United Kingdom": 985.8
   },
-  "fetched": "2026-12-10",
+  "fetched": "2026-12-11",
   "month": "2026-09",
   "total": 9241.2
  }
