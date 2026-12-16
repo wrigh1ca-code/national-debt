@@ -1,24 +1,24 @@
 {
  "_errors": {},
- "_run": "2026-12-15 16:52 UTC",
+ "_run": "2026-12-16 10:14 UTC",
  "debt": {
-  "date": "2026-12-11",
-  "fetched": "2026-12-15",
-  "intragov": 7766863802754.03,
-  "pace_from": "2025-12-11",
-  "per_second": 77949.74500324555,
-  "public": 33041154390218.56,
-  "total": 40808018192972.59
+  "date": "2026-12-14",
+  "fetched": "2026-12-16",
+  "intragov": 7772899846640.23,
+  "pace_from": "2025-12-15",
+  "per_second": 76114.11474973176,
+  "public": 33040238871833.53,
+  "total": 40813138718473.76
  },
  "fred": {
   "corp_profits": {
    "date": "2026-07-01",
-   "fetched": "2026-12-15",
+   "fetched": "2026-12-16",
    "value": 4770.721
   },
   "fed_treasuries": {
    "date": "2026-12-09",
-   "fetched": "2026-12-15",
+   "fetched": "2026-12-16",
    "value": 4602286.0,
    "year_end_T": [
     [
@@ -105,12 +105,12 @@
   },
   "gdp": {
    "date": "2026-07-01",
-   "fetched": "2026-12-15",
+   "fetched": "2026-12-16",
    "value": 33056.203
   },
   "monetary_base": {
    "date": "2026-10-01",
-   "fetched": "2026-12-15",
+   "fetched": "2026-12-16",
    "value": 5460.2,
    "year_end_T": [
     [
@@ -225,12 +225,12 @@
   },
   "mortgage30": {
    "date": "2026-12-10",
-   "fetched": "2026-12-15",
+   "fetched": "2026-12-16",
    "value": 7.23
   },
   "personal_income": {
    "date": "2026-10-01",
-   "fetched": "2026-12-15",
+   "fetched": "2026-12-16",
    "value": 27909.1
   }
  },
@@ -248,7 +248,7 @@
    "United Kingdom": 102,
    "United States": 127
   },
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-16",
   "world": 95,
   "year": 2026
  },
@@ -261,7 +261,7 @@
    "receipts": 726.0395858486801,
    "through": "November"
   },
-  "fetched": "2026-12-15",
+  "fetched": "2026-12-16",
   "last_full_fy": {
    "deficit": 1988.32577207235,
    "fy": 2026,
@@ -274,13 +274,13 @@
  },
  "tic": {
   "countries": {
-   "Belgium": 507.9,
-   "China": 563.9,
-   "Japan": 1063.1,
-   "United Kingdom": 985.8
+   "Belgium": 503.4,
+   "China": 558.7,
+   "Japan": 1094.0,
+   "United Kingdom": 944.9
   },
-  "fetched": "2026-12-15",
-  "month": "2026-09",
-  "total": 9241.2
+  "fetched": "2026-12-16",
+  "month": "2026-10",
+  "total": 9326.0
  }
 }
