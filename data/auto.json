@@ -1,14 +1,21 @@
 {
- "_errors": {},
- "_run": "2026-12-18 02:24 UTC",
+ "_errors": {
+  "fred.corp_profits": "csv: HTTP Error 403: Forbidden",
+  "fred.fed_treasuries": "csv: HTTP Error 403: Forbidden",
+  "fred.gdp": "csv: HTTP Error 403: Forbidden",
+  "fred.monetary_base": "csv: HTTP Error 403: Forbidden",
+  "fred.mortgage30": "csv: HTTP Error 403: Forbidden",
+  "fred.personal_income": "csv: HTTP Error 403: Forbidden"
+ },
+ "_run": "2026-12-19 02:17 UTC",
  "debt": {
-  "date": "2026-12-16",
-  "fetched": "2026-12-18",
-  "intragov": 7772956609413.58,
-  "pace_from": "2025-12-16",
-  "per_second": 78245.36565459639,
-  "public": 33090768818881.87,
-  "total": 40863725428295.45
+  "date": "2026-12-17",
+  "fetched": "2026-12-19",
+  "intragov": 7779864768993.14,
+  "pace_from": "2025-12-17",
+  "per_second": 78652.30003782037,
+  "public": 33079510784784.59,
+  "total": 40859375553777.73
  },
  "fred": {
   "corp_profits": {
@@ -248,7 +255,7 @@
    "United Kingdom": 102,
    "United States": 127
   },
-  "fetched": "2026-12-18",
+  "fetched": "2026-12-19",
   "world": 95,
   "year": 2026
  },
@@ -261,7 +268,7 @@
    "receipts": 726.0395858486801,
    "through": "November"
   },
-  "fetched": "2026-12-18",
+  "fetched": "2026-12-19",
   "last_full_fy": {
    "deficit": 1988.32577207235,
    "fy": 2026,
@@ -279,7 +286,7 @@
    "Japan": 1094.0,
    "United Kingdom": 944.9
   },
-  "fetched": "2026-12-18",
+  "fetched": "2026-12-19",
   "month": "2026-10",
   "total": 9326.0
  }
