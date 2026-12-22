@@ -1,31 +1,24 @@
 {
- "_errors": {
-  "fred.corp_profits": "csv: HTTP Error 403: Forbidden",
-  "fred.fed_treasuries": "csv: HTTP Error 403: Forbidden",
-  "fred.gdp": "csv: HTTP Error 403: Forbidden",
-  "fred.monetary_base": "csv: HTTP Error 403: Forbidden",
-  "fred.mortgage30": "csv: HTTP Error 403: Forbidden",
-  "fred.personal_income": "csv: HTTP Error 403: Forbidden"
- },
- "_run": "2026-12-21 02:12 UTC",
+ "_errors": {},
+ "_run": "2026-12-22 03:57 UTC",
  "debt": {
-  "date": "2026-12-17",
-  "fetched": "2026-12-21",
-  "intragov": 7779864768993.14,
-  "pace_from": "2025-12-17",
-  "per_second": 78652.30003782037,
-  "public": 33079510784784.59,
-  "total": 40859375553777.73
+  "date": "2026-12-18",
+  "fetched": "2026-12-22",
+  "intragov": 7781251211489.24,
+  "pace_from": "2025-12-18",
+  "per_second": 78745.65201780679,
+  "public": 33077443155335.1,
+  "total": 40858694366824.34
  },
  "fred": {
   "corp_profits": {
    "date": "2026-07-01",
-   "fetched": "2026-12-18",
+   "fetched": "2026-12-22",
    "value": 4770.721
   },
   "fed_treasuries": {
    "date": "2026-12-16",
-   "fetched": "2026-12-18",
+   "fetched": "2026-12-22",
    "value": 4606635.0,
    "year_end_T": [
     [
@@ -112,12 +105,12 @@
   },
   "gdp": {
    "date": "2026-07-01",
-   "fetched": "2026-12-18",
+   "fetched": "2026-12-22",
    "value": 33056.203
   },
   "monetary_base": {
    "date": "2026-10-01",
-   "fetched": "2026-12-18",
+   "fetched": "2026-12-22",
    "value": 5460.2,
    "year_end_T": [
     [
@@ -232,12 +225,12 @@
   },
   "mortgage30": {
    "date": "2026-12-17",
-   "fetched": "2026-12-18",
+   "fetched": "2026-12-22",
    "value": 7.15
   },
   "personal_income": {
    "date": "2026-10-01",
-   "fetched": "2026-12-18",
+   "fetched": "2026-12-22",
    "value": 27909.1
   }
  },
@@ -255,7 +248,7 @@
    "United Kingdom": 102,
    "United States": 127
   },
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-22",
   "world": 95,
   "year": 2026
  },
@@ -268,7 +261,7 @@
    "receipts": 726.0395858486801,
    "through": "November"
   },
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-22",
   "last_full_fy": {
    "deficit": 1988.32577207235,
    "fy": 2026,
@@ -286,7 +279,7 @@
    "Japan": 1094.0,
    "United Kingdom": 944.9
   },
-  "fetched": "2026-12-21",
+  "fetched": "2026-12-22",
   "month": "2026-10",
   "total": 9326.0
  }
