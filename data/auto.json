@@ -1,24 +1,24 @@
 {
  "_errors": {},
- "_run": "2026-12-29 04:40 UTC",
+ "_run": "2026-12-30 03:32 UTC",
  "debt": {
-  "date": "2026-12-24",
-  "fetched": "2026-12-29",
-  "intragov": 7804475579159.11,
-  "pace_from": "2025-12-24",
-  "per_second": 79733.69355944595,
-  "public": 33062852882744.75,
-  "total": 40867328461903.86
+  "date": "2026-12-28",
+  "fetched": "2026-12-30",
+  "intragov": 7809899474028.65,
+  "pace_from": "2025-12-29",
+  "per_second": 80367.66039301896,
+  "public": 33104015488890.32,
+  "total": 40913914962918.97
  },
  "fred": {
   "corp_profits": {
    "date": "2026-07-01",
-   "fetched": "2026-12-29",
+   "fetched": "2026-12-30",
    "value": 4784.834
   },
   "fed_treasuries": {
    "date": "2026-12-23",
-   "fetched": "2026-12-29",
+   "fetched": "2026-12-30",
    "value": 4613782.0,
    "year_end_T": [
     [
@@ -105,12 +105,12 @@
   },
   "gdp": {
    "date": "2026-07-01",
-   "fetched": "2026-12-29",
+   "fetched": "2026-12-30",
    "value": 33067.806
   },
   "monetary_base": {
    "date": "2026-11-01",
-   "fetched": "2026-12-29",
+   "fetched": "2026-12-30",
    "value": 5457.3,
    "year_end_T": [
     [
@@ -225,12 +225,12 @@
   },
   "mortgage30": {
    "date": "2026-12-24",
-   "fetched": "2026-12-29",
+   "fetched": "2026-12-30",
    "value": 7.21
   },
   "personal_income": {
    "date": "2026-11-01",
-   "fetched": "2026-12-29",
+   "fetched": "2026-12-30",
    "value": 28017.8
   }
  },
@@ -248,7 +248,7 @@
    "United Kingdom": 102,
    "United States": 127
   },
-  "fetched": "2026-12-29",
+  "fetched": "2026-12-30",
   "world": 95,
   "year": 2026
  },
@@ -261,7 +261,7 @@
    "receipts": 726.0395858486801,
    "through": "November"
   },
-  "fetched": "2026-12-29",
+  "fetched": "2026-12-30",
   "last_full_fy": {
    "deficit": 1988.32577207235,
    "fy": 2026,
@@ -279,7 +279,7 @@
    "Japan": 1094.0,
    "United Kingdom": 944.9
   },
-  "fetched": "2026-12-29",
+  "fetched": "2026-12-30",
   "month": "2026-10",
   "total": 9326.0
  }
